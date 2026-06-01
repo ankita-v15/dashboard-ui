@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Frontend Dashboard UI</title>
+
+  <!-- CSS FILE -->
+  <link rel="stylesheet" href="ui.css">
+</head>
+
+<body>
+
+  <!-- MAIN CONTAINER -->
+  <div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+      <div class="logo">
+        <h2>Frontend UI</h2>
+      </div>
+
+      <nav class="menu">
+
+        <a href="#dashboard" class="active">
+          Dashboard
+        </a>
+
+        <a href="#pricing">
+          Pricing
+        </a>
+
+        <a href="#analytics">
+          Analytics
+        </a>
+
+        <a href="#settings">
+          Settings
+        </a>
+
+      </nav>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+      <!-- TOP NAVBAR -->
+      <header class="top-navbar">
+
+        <div class="search-box">
+          <input 
+            type="text" 
+            id="search-input"
+            placeholder="Search here..."
+          >
+          <div id="search-results"></div>
+        </div>
+
+        <div class="nav-actions">
+
+          <!-- THEME BUTTON -->
+          <button id="theme-toggle">
+            🌙
+          </button>
+           <button id="menu-btn">☰</button>
+          <!-- PROFILE -->
+          <div class="profile">
+
+            <img 
+              src="images/me.jpg" 
+              alt="profile"
+            >
+
+            <span>
+              AI Developer
+            </span>
+
+          </div>
+
+        </div>
+
+      </header>
+
+      <!-- DASHBOARD SECTION -->
+      <section class="hero-section" id="dashboard">
+
+        <div class="welcome-card">
+
+          <h1>
+            Welcome Back 👋
+          </h1>
+
+          <p>
+           Welcome Back! Monitor your data and manage your workspace efficiently.
+          </p>
+
+        </div>
+
+      </section>
+
+      <!-- STATS -->
+      <section class="stats-section">
+
+        <div class="stat-card">
+          <h3>Total Users</h3>
+          <p>1,240</p>
+        </div>
+
+        <div class="stat-card">
+          <h3>Revenue</h3>
+          <p>$8,430</p>
+        </div>
+
+        <div class="stat-card">
+          <h3>Projects</h3>
+          <p>32</p>
+        </div>
+
+      </section>
+
+      <!-- PRICING SECTION -->
+      <section class="pricing-section" id="pricing">
+
+        <div class="section-title">
+          <h2>Pricing Plans</h2>
+        </div>
+
+        <div class="pricing-cards">
+
+          <!-- BASIC -->
+          <div class="price-card">
+
+            <h3>Basic</h3>
+
+            <h1>$8</h1>
+
+            <p>Per Month</p>
+
+            <button>
+              Purchase
+            </button>
+
+            <ul>
+              <li>3 Private Projects</li>
+              <li>Basic Support</li>
+              <li>1 Team Member</li>
+            </ul>
+
+          </div>
+
+          <!-- PREMIUM -->
+          <div class="price-card featured">
+
+            <div class="badge">
+              Popular
+            </div>
+
+            <h3>Premium</h3>
+
+            <h1>$12</h1>
+
+            <p>Per Month</p>
+
+            <button>
+              Purchase
+            </button>
+
+            <ul>
+              <li>25 Private Projects</li>
+              <li>Premium Support</li>
+              <li>3 Team Members</li>
+            </ul>
+
+          </div>
+
+          <!-- PROFESSIONAL -->
+          <div class="price-card">
+
+            <h3>Professional</h3>
+
+            <h1>$16</h1>
+
+            <p>Per Month</p>
+
+            <button>
+              Purchase
+            </button>
+
+            <ul>
+              <li>Unlimited Projects</li>
+              <li>Premium Support</li>
+              <li>10 Team Members</li>
+            </ul>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- ANALYTICS -->
+      <section class="analytics-section" id="analytics">
+
+        <div class="section-title">
+          <h2>Analytics</h2>
+        </div>
+
+        
+        <div class="chart-box">
+
+    <div class="bar-group">
+        
+        <div class="chart-line line1">
+          
+          <span>Users</span>
+        </div>
+            </div>
+
+    <div class="bar-group">
+        
+        <div class="chart-line line2">
+          
+          <span>Sales</span>
+        </div>
+        
+    </div>
+
+    <div class="bar-group">
+        
+        <div class="chart-line line3">
+          
+          <span>Visits</span>
+        </div>
+        
+    </div>
+
+</div>
+
+      </section>
+
+      <!-- SETTINGS -->
+      <section class="settings-section" id="settings">
+
+        <div class="section-title">
+          <h2>Settings</h2>
+        </div>
+
+        <div class="settings-box">
+
+          <div class="setting-item">
+            <span>Dark Theme</span>
+            <button class="small-btn" id="theme-setting-btn">
+              Enable
+            </button>
+          </div>
+
+          <div class="setting-item">
+            <span>Email Notification</span>
+            <button class="small-btn  active-btn" id="email-btn">
+              Active
+            </button>
+          </div>
+
+          <div class="setting-item">
+            <span>Account Privacy</span>
+            <button class="small-btn" id="privacy-btn">
+              Manage
+            </button>
+          </div>
+
+        </div>
+
+      </section>
+
+    </main>
+
+  </div>
+  <footer>
+    <p>Designed & Developed by Ankita</p>
+    <p>Frontend Dashboard UI Project</p>
+</footer>
+
+  <div id="notification" class ="notification"></div>
+  <!-- PRIVACY MODAL -->
+
+<div class="privacy-modal" id="privacy-modal">
+
+  <div class="modal-content">
+
+    <h2>Privacy Settings</h2>
+
+    <p>✔ Public Profile</p>
+
+    <p>✔ Two Factor Authentication</p>
+
+    <p>✔ Password Protection</p>
+
+    <button id="close-modal">
+      Close
+    </button>
+
+  </div>
+
+</div>
+
+  <!-- JS FILE -->
+  <script src="dashboad.js"></script>
+
+</body>
+</html>
